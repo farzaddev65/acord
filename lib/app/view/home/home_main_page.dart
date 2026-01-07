@@ -302,7 +302,7 @@ class _HomeMainPageState extends State<HomeMainPage> with HomeController {
                                 //   title: '${s.offSecurity} ${s.part}',
                                 // ).onTap(() => sendCode2(Core.offP1)),
                               ],
-                            ).marginOnly(bottom: 16),
+                            ).marginOnly(bottom: 16),//
 
                             Obx(() {
                               return Visibility(
